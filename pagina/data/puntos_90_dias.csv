@@ -1,7 +1,4 @@
 fecha,latitud,longitud,departamento,seccion
-2026-09-03,-17.4069022,-63.8505953,santa_cruz,yapacani (fin pte.) - san german (ac. cmpto. s.n.c.)
-2026-09-03,-16.9747231,-65.4126394,cochabamba,chimore (fin pte.) - villa tunari (fin puente)
-2026-09-03,-16.12619,-68.64548,la_paz,cr.rt. 0002 (huarina) - achacachi
 2026-09-08,-18.08086,-64.39496,santa_cruz,cr. rt. 0005 (la palizada) - quilco (fin c.a.)
 2026-09-09,-18.08086,-64.39496,santa_cruz,cr. rt. 0005 (la palizada) - quilco (fin c.a.)
 2026-09-09,-17.5302009,-63.1615455,santa_cruz,santa cruz (4to. anillo) - warnes (inic. doble via)
@@ -50,3 +47,11 @@ fecha,latitud,longitud,departamento,seccion
 2026-12-01,-16.9747231,-65.4126394,cochabamba,chimore (fin pte.) - villa tunari (fin puente)
 2026-12-01,-16.9478159,-62.5977415,santa_cruz,los troncos - com. núcleo i
 2026-12-01,-15.0825896,-67.0563284,beni,21 de septiembe (inic. pavimento) - yucumo (inic. pte. de acceso)
+2026-12-02,-18.4539646,-66.5619564,potosi,entrada llallagua (alcantarilla) - entrada uncia (cmpto. snc)
+2026-12-02,-17.2490544,-62.5554453,santa_cruz,cuatro cañadas - los troncos
+2026-12-02,-17.102812,-64.8024273,cochabamba,puente lagrimas (fin) - cr. rt. 0015 (ivirgarzama)
+2026-12-02,-17.0339964,-64.8727133,cochabamba,cr. rt. 0015 (ivirgarzama) - chimore (fin pte.)
+2026-12-02,-17.0161936,-65.652048,cochabamba,villa tunari (fin puente) - pte. espiritu santo ii (fin)
+2026-12-02,-16.9747231,-65.4126394,cochabamba,chimore (fin pte.) - villa tunari (fin puente)
+2026-12-02,-16.9478159,-62.5977415,santa_cruz,los troncos - com. núcleo i
+2026-12-02,-15.0825896,-67.0563284,beni,21 de septiembe (inic. pavimento) - yucumo (inic. pte. de acceso)
