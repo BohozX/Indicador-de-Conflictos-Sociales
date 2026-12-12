@@ -1,9 +1,9 @@
 {
  "dias": 90,
- "desde": "2026-09-13",
- "hasta": "2026-12-11",
- "ultimo_valor": 5,
+ "desde": "2026-09-14",
+ "hasta": "2026-12-12",
+ "ultimo_valor": 4,
  "maximo": 14,
- "dias_con_bloqueo": 26,
- "suma_dias_bloqueo": 107
+ "dias_con_bloqueo": 27,
+ "suma_dias_bloqueo": 111
 }
